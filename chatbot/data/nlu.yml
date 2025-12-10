@@ -1,0 +1,127 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - Xin chào
+    - Chào bạn
+
+- intent: goodbye
+  examples: |
+    - Tạm biệt
+    - Hẹn gặp lại
+    - Bye
+    - goodbye
+    - have a nice day
+    - see you around
+    - bye bye
+    - see you later
+
+- intent: buy_shirt
+  examples: |
+    - tôi muốn mua một [áo](category)
+    - tôi muốn mua một chiếc [áo](category)
+    - tôi muốn mua [áo thun](category)
+    - tôi cần mua một chiếc [áo](category)
+    - bạn có thể gợi ý cho tôi một chiếc [áo](category) tốt không?
+    - xin giới thiệu cho tôi một chiếc [áo](category)
+    - tôi muốn mua một [áo](category)
+    - tôi muốn mua một chiếc [áo sơ mi](category)
+
+- intent: buy_pants
+  examples: |
+    - tôi muốn mua một [quần](category)
+    - tôi cần một chiếc [quần jean](category)
+    - tôi muốn mua [quần](category)
+    - tôi muốn mua một chiếc [quần jean](category)
+    - bạn có thể giới thiệu cho tôi một chiếc [quần](category) tốt không?
+
+- intent: buy_skirt
+  examples: |
+    - tôi muốn mua một [đầm](category)
+    - tôi muốn mua một [váy](category)
+    - tôi cần mua một chiếc [váy](category)
+    - bạn có thể gợi ý cho tôi một chiếc [váy](category) đẹp không?
+    - tôi muốn mua [váy](category) đi tiệc
+    - tôi muốn mua một chiếc [váy](category) dạ hội
+
+- intent: bot_challenge
+  examples: |
+    - bạn có phải là bot không?
+    - bạn có phải là người không?
+    - tôi đang nói chuyện với bot phải không?
+    - tôi đang nói chuyện với người phải không?
+
+- intent: inform_price
+  examples: |
+    - khoảng [200000](price)
+    - tầm [300](price)
+    - dưới [500](price)
+    - [400](price)
+    - giá khoảng [250000](price)
+    - [350000](price)
+
+- intent: search_product_instructions
+  examples: |
+    - Làm thế nào để tìm kiếm sản phẩm?
+    - Tôi muốn biết cách tìm sản phẩm cần mua
+    - Hướng dẫn tôi cách tìm sản phẩm
+    - Cách để tìm kiếm món hàng tôi cần mua
+    - Tìm sản phẩm như thế nào?
+
+- intent: check_order
+  examples: |
+    - Tôi muốn kiểm tra đơn hàng
+    - Đơn hàng của tôi đâu rồi?
+    - Kiểm tra trạng thái đơn hàng giúp tôi
+    - Tôi đã đặt hàng rồi, kiểm tra giúp tôi với
+    - Tra cứu đơn hàng
+    - Đơn hàng của tôi đang ở đâu?
+
+- intent: order_guide
+  examples: |
+    - Hướng dẫn đặt hàng
+    - Làm sao để đặt hàng?
+    - Tôi muốn đặt hàng như thế nào?
+    - Hướng dẫn cách mua hàng
+    - Làm thế nào để mua sản phẩm?
+    - Cách đặt hàng ra sao?
+
+- synonym: áo
+  examples: |
+    - áo thun
+    - áo sơ mi
+    - áo
+
+- synonym: quần
+  examples: |
+    - quần jean
+    - quần tây
+    - quần
+
+- synonym: váy
+  examples: |
+    - váy
+    - váy dài
+    - váy ngắn
+    - đầm 
+
+- synonym: tìm kiếm sản phẩm
+  examples: |
+    - tìm sản phẩm
+    - tìm kiếm sản phẩm
+
+- synonym: kiểm tra đơn hàng
+  examples: |
+    - đơn hàng
+    - trạng thái đơn hàng
+    - kiểm tra đơn hàng
+
+- synonym: đặt hàng
+  examples: |
+    - đặt hàng
+    - mua hàng
+    - mua sản phẩm

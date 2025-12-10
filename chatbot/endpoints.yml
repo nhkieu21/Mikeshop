@@ -1,0 +1,16 @@
+action_endpoint:
+  url: "http://localhost:5055/webhook"
+
+socketio:
+  user_message: /webhooks/socketio/webhook
+  system_message: /webhooks/socketio/system
+  session_persistence: false
+  port: 5005
+
+tracker_store:
+  type: mongod
+  url: mongodb://localhost:27017
+  db: mikeshop 
+  collection: messages       
+  auth_source: admin 
+

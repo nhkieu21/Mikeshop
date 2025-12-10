@@ -1,0 +1,47 @@
+version: "3.1"
+
+stories:
+- story: mua áo
+  steps:
+  - intent: buy_shirt
+  - action: utter_ask_shirt
+
+- story: mua quần
+  steps:
+  - intent: buy_pants
+  - action: utter_ask_pants
+
+- story: mua váy
+  steps:
+  - intent: buy_skirt
+  - action: utter_ask_skirt
+
+- story: giá
+  steps:
+  - intent: inform_price
+  - action: action_show_product_by_price
+
+- story: chào hỏi
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- story: tạm biệt
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: tìm kiếm sản phẩm
+  steps:
+  - intent: search_product_instructions
+  - action: utter_search_product_instructions
+
+- story: kiểm tra đơn hàng
+  steps:
+  - intent: check_order
+  - action: action_show_order_codes
+
+- story: Hướng dẫn đặt hàng
+  steps:
+    - intent: order_guide
+    - action: utter_order_guide

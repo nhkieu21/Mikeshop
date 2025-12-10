@@ -1,0 +1,71 @@
+version: "3.1"
+
+intents:
+  - greet
+  - buy_shirt
+  - buy_pants
+  - buy_skirt
+  - goodbye
+  - inform_price
+  - search_product_instructions
+  - check_order
+  - order_guide
+
+entities:
+  - category
+  - price
+
+slots:
+  category:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: category
+
+  price:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: price
+
+responses:
+  utter_greet:
+    - text: "Chào bạn! Tôi là Mike Bot. Tôi có thể giúp gì được cho bạn?"
+
+  utter_ask_shirt:
+    - text: "Bạn muốn mua áo trong tầm giá bao nhiêu?"
+  
+  utter_ask_pants:
+    - text: "Bạn muốn mua quần trong tầm giá bao nhiêu?"
+
+  utter_ask_skirt:
+    - text: "Bạn muốn mua váy trong tầm giá bao nhiêu?"
+
+  utter_search_product_instructions:
+    - text: |
+        Bạn có thể tìm kiếm sản phẩm bằng cách nhập tên sản phẩm vào thanh tìm kiếm ở đầu trang.
+        
+        Bạn cần tôi hỗ trợ gì nữa không?
+
+  utter_order_guide:
+    - text: |
+        Để đặt hàng tại MikeShop, bạn làm theo các bước sau:
+        1. Chọn sản phẩm bạn muốn mua.
+        2. Nhấn nút "Thêm vào giỏ hàng".
+        3. Vào giỏ hàng và nhấn "Thanh toán".
+        4. Nhập thông tin giao hàng và xác nhận đơn.
+
+        Bạn cần tôi hỗ trợ gì nữa không?
+
+
+  utter_goodbye:
+    - text: "Chúc bạn một ngày tốt lành!"
+
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+
+actions:
+  - action_show_product_by_price
+  - action_show_order_codes
